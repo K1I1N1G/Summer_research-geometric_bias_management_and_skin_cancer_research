@@ -1,1 +1,1 @@
-The ablations are for research of novel enla performance with Dense net, while the summer research report is for model second custom enla and its performance enhancement for RepVGG net architecture.
+The ablations are for research of novel enla performance with Dense net, while the summer research report is for second model with custom enla and its performance enhancement for RepVGG net architecture as well as geometric bias reduction blocks CBS and GEB.
